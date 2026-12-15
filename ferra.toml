@@ -1,0 +1,10 @@
+[package]
+name = "pg"
+version = "0.1.0"
+edition = "1"
+
+[dependencies]
+crypto = { git = "https://github.com/ferra-lang/crypto.git", branch = "main" }
+dns = { git = "https://github.com/ferra-lang/dns.git", branch = "main" }
+
+[lib]
